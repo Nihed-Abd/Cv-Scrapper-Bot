@@ -5,6 +5,8 @@ from faker import Faker
 from tqdm import tqdm
 import pandas as pd
 
+import utils.transport
+import utils.session
 # Initialize Faker with French locale
 fake = Faker(['fr_FR'])
 
